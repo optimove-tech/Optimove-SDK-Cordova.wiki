@@ -80,7 +80,7 @@ You can use it as follows:
 
 ```dart
 Optimove.setOnInboxUpdatedHandler(() {
-      _loadState();
+      
 });
 ```
 
