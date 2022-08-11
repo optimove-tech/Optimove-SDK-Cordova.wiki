@@ -26,7 +26,7 @@ Your optimove.json file should look something like this:
 
 To integrate deep linking into your Android project, you have to complete the following steps.
 
-the value of enableDeferredDeepLinking in the optimove.json to 'true'.
+Set the value of enableDeferredDeepLinking in the optimove.json to 'true'.
 
 Add following overrides to the main activity:
 
