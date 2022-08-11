@@ -57,4 +57,5 @@ Configure a deep link handler on the javascript side:
 function deepLinkHandler(deepLinkObject){
    // deep link handling
   }
-Optimove.setDeepLinkHandler(deepLinkData);```
+Optimove.setDeepLinkHandler(deepLinkData);
+```
