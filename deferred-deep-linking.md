@@ -14,14 +14,14 @@ To use Deferred Deep Links with your Android app, toggle the switch next to Andr
 
 As mentioned in the initialization section deferred deep linking is configured during initialization.
 
-Your optimove.json file should look something like this:
+Your optimove.json file should look something like this:```json
 {
   "optimoveCredentials": "YOUR_OPTIMOVE_CREDENTIALS",
   "optimobileCredentials": "YOUR_OPTIMOVE_MOBILE_CREDENTIALS",
   "inAppConsentStrategy": "in-app-disabled|auto-enroll|explicit-by-user",
   "enableDeferredDeepLinking": false
 }
-
+```
 To integrate deep linking into your Android project, you have to complete the following steps.
 
 Add following overrides to the main activity:
