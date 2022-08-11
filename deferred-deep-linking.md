@@ -12,23 +12,17 @@ To use Deferred Deep Links with your Android app, toggle the switch next to Andr
 
 ## Project setup
 
+As mentioned in the initialization section deferred deep linking is configured during initialization.
+
+Your optimove.json file should look something like this:
+{
+  "optimoveCredentials": "YOUR_OPTIMOVE_CREDENTIALS",
+  "optimobileCredentials": "YOUR_OPTIMOVE_MOBILE_CREDENTIALS",
+  "inAppConsentStrategy": "in-app-disabled|auto-enroll|explicit-by-user",
+  "enableDeferredDeepLinking": false
+}
+
 To integrate deep linking into your Android project, you have to complete the following steps.
-
-Add an intent filter to your main activity:
-
-```xml
-<intent-filter android:label="deepLabel" android:autoVerify="true">
-    <action android:name="android.intent.action.VIEW" />
-    <category android:name="android.intent.category.DEFAULT" />
-    <category android:name="android.intent.category.BROWSABLE" />
-    <!-- Specify which URIs should be matched. Note, domain should be .lnk.click -->
-    <data android:scheme="https" android:host="subdomain.lnk.click"/>
-</intent-filter>
-```
-
-> Note that the subdomain you specify above should match the one you specified on the deep link configuration page on the Mobile Marketing UI.
-
-> Note that setting `android:autoVerify="true"` will verify ownership of the domain, so, instead of offering a list of apps to select from your app will open automatically. No further actions are needed to enable this.
 
 Add following overrides to the main activity:
 
@@ -58,23 +52,8 @@ public void onWindowFocusChanged(boolean hasFocus) {
 //}
 ```
 
-Configure a deep link handler:
-
-```java
-OptimoveConfig config = new OptimoveConfig.Builder(
-    "<YOUR_OPTIMOVE_CREDENTIALS>","<YOUR_OPTIMOVE_MOBILE_CREDENTIALS>"
-    ).enableDeepLinking(null, new MyDeferredDeepLinkHandler())
-    .build());
-
-Optimove.initialize(this, config);
-```
-
-A stub implementation of the handler could be as follows:
-
-```java
-public class MyDeferredDeepLinkHandler implements DeferredDeepLinkHandlerInterface {
-    public void handle(Context context, DeferredDeepLinkHelper.DeepLinkResolution resolution, String link, @Nullable DeferredDeepLinkHelper.DeepLink data){
-       //- Inspect the data payload and run code as needed.
-   }
-}
-```
+Configure a deep link handler on the javascript side:
+` function deepLinkHandler(deepLinkObject){
+   // deep link handling
+  }
+Optimove.setDeepLinkHandler(deepLinkData);`
