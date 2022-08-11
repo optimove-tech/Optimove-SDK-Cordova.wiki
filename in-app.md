@@ -41,7 +41,7 @@ To retrieve a list of messages from the user's inbox and present the first in th
 
 ```dart
 var items = await Optimove.getInboxItems();
-Optimove.presentInboxMessage(items.first);
+Optimove.presentInboxMessage(items[0]);
 ```
 
 ### Mark as read
@@ -52,7 +52,7 @@ To mark a single or all inbox messages as read:
 var items = await Optimove.getInboxItems();
 
 //single
-Optimove.markAsRead(items.first);
+Optimove.markAsRead(items[0]);
 //all
 Optimove.markAllInboxItemsAsRead();
 ```
@@ -63,7 +63,7 @@ You can also delete an in-app message from inbox:
 
 ```dart
 var items = await Optimove.getInboxItems();
-Optimove.deleteMessageFromInbox(items.first);
+Optimove.deleteMessageFromInbox(items[0]);
 ```
 
 ### Inbox updated handler
@@ -94,9 +94,9 @@ var summary = await Optimove.getInboxSummary();
 
 ### Get inbox item's image URL
 
-Each inbox item may have an image associated with it. `getImageUrl` returns a string url to the image or `null` if there is no image.
+Each inbox item may have an image associated with it. `imageUrl` is a string url to the image or `null` if there is no image.
 
 ```dart
 var items = await Optimove.getInboxItems();
-String url = items.first.getImageUrl();
+String url = items[0].imageUrl;
 ```
