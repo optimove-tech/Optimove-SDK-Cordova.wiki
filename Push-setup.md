@@ -137,7 +137,8 @@ For push delivery tracking, dismissed tracking and badges to work correctly you 
 
 # Registering for & Handling Push Notifications - javascript side
 To register for push notifications call 
-`Optimove.pushRegister();`
+`Optimove.pushRegister();`.
+
 The following sample code shows how to use Optimove to handle push notifications and deep links.
 
 ```JS
