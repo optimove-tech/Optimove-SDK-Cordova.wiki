@@ -17,3 +17,9 @@ Create a `optimove.json` file in your project's root directory with the followin
 ```
 
 In your JS code, you can now use Optimove features
+(Optional) Optimove SDK includes Firebase Bill of Materials. You may override BoM version by adding build-extras.gradle to platforms/android/app with the following content.
+`ext {
+    // Optimove supports [19.0.0, 22.99.99] Firebase Messaging version range,
+    // which corresponds to [20.0.0, 28.99.99] Bill of Materials version range.
+    OptimoveFirebaseBoMVersion = "28.2.0"
+}`
