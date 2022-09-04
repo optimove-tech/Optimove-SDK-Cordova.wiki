@@ -28,6 +28,22 @@ To integrate deep linking into your Android project, you have to complete the fo
 
 Set the value of enableDeferredDeepLinking in the optimove.json to 'true'.
 
+Add an intent filter to your main activity:
+
+```xml
+<intent-filter android:label="deepLabel" android:autoVerify="true">
+    <action android:name="android.intent.action.VIEW" />
+    <category android:name="android.intent.category.DEFAULT" />
+    <category android:name="android.intent.category.BROWSABLE" />
+    <!-- Specify which URIs should be matched. Note, domain should be .lnk.click -->
+    <data android:scheme="https" android:host="subdomain.lnk.click"/>
+</intent-filter>
+```
+
+> Note that the subdomain you specify above should match the one you specified on the deep link configuration page on the Mobile Marketing UI.
+
+> Note that setting `android:autoVerify="true"` will verify ownership of the domain, so, instead of offering a list of apps to select from your app will open automatically. No further actions are needed to enable this.
+
 Add following overrides to the main activity:
 
 ```java
