@@ -20,13 +20,14 @@ Your optimove.json file should look something like this:
   "optimoveCredentials": "YOUR_OPTIMOVE_CREDENTIALS",
   "optimobileCredentials": "YOUR_OPTIMOVE_MOBILE_CREDENTIALS",
   "inAppConsentStrategy": "in-app-disabled|auto-enroll|explicit-by-user",
-  "enableDeferredDeepLinking": false
+  "enableDeferredDeepLinking": "false"
 }
 ```
 
 To integrate deep linking into your Android project, you have to complete the following steps.
 
 Set the value of enableDeferredDeepLinking in the optimove.json to 'true'.
+> Note that the value of enableDeferredDeepLinking should be a String.
 
 Add an intent filter to your main activity:
 
