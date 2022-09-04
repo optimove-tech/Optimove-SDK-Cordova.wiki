@@ -31,17 +31,25 @@ Set the value of enableDeferredDeepLinking in the optimove.json to 'true'.
 Add following overrides to the main activity:
 
 ```java
-@Override
-protected void onCreate(Bundle savedInstanceState) {
-    super.onCreate(savedInstanceState);
-    Optimove.getInstance().seeIntent(getIntent(), savedInstanceState);
-}
+  @Override
+    public void onCreate(Bundle savedInstanceState)
+    {
+        super.onCreate(savedInstanceState);
+        Optimove.getInstance().seeIntent(getIntent(), savedInstanceState);
+        // enable Cordova apps to be started in the background
+        Bundle extras = getIntent().getExtras();
+        if (extras != null && extras.getBoolean("cdvStartInBackground", false)) {
+            moveTaskToBack(true);
+        }
 
-@Override
-public void onWindowFocusChanged(boolean hasFocus) {
-    super.onWindowFocusChanged(hasFocus);
-    Optimove.getInstance().seeInputFocus(hasFocus);
-}
+        // Set by <content src="index.html" /> in config.xml
+        loadUrl(launchUrl);
+    }
+    @Override
+    public void onWindowFocusChanged(boolean hasFocus) {
+        super.onWindowFocusChanged(hasFocus);
+        Optimove.getInstance().seeInputFocus(hasFocus);
+    }
 
 /*
  * If the main activity in AndroidManifest has android:launchMode="singleTop", add following lines as well.
