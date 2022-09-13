@@ -1,7 +1,7 @@
 
 ## Project setup
 
-To enable deferred deep linking add respective flag to your `optimove.json`:
+To enable deferred deep linking add the flag below to your `optimove.json`:
 ```json
 {
   ...
