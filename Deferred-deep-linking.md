@@ -20,11 +20,11 @@ Next, modify `config.xml` to add the following:
     <platform name="android">
     	<config-file parent="/manifest/application/activity" target="AndroidManifest.xml">
     		<intent-filter android:label="deepLabel" android:autoVerify="true">
-    			<action android:name="android.intent.action.VIEW" />
-    			<category android:name="android.intent.category.DEFAULT" />
-    			<category android:name="android.intent.category.BROWSABLE" />
-    			<!-- Specify which URIs should be matched. Note, domain should be .lnk.click -->
-    			<data android:scheme="https" android:host="cordova-example-optimove.lnk.click"/>
+    		    <action android:name="android.intent.action.VIEW" />
+    		    <category android:name="android.intent.category.DEFAULT" />
+    		    <category android:name="android.intent.category.BROWSABLE" />
+    		    <!-- Specify which URIs should be matched. Note, domain should be .lnk.click -->
+    		    <data android:scheme="https" android:host="cordova-example-optimove.lnk.click"/>
     		</intent-filter>
     	</config-file>
     
