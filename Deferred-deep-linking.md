@@ -43,8 +43,15 @@ Next, modify `config.xml` to add the following:
 Finally, configure a deep link handler on the javascript side:
 ```javascript 
 function deepLinkHandler(deepLinkObject){
-   // deep link handling
-  }
+   console.log(deepLinkObject);
+   // {
+   //     "resolution": 4,
+   //     "data": {
+   //         "data": {"my-data": true},
+   //         ...
+   //     }
+   // }
+}
 Optimove.setDeepLinkHandler(deepLinkData);
 ```
 
