@@ -52,7 +52,7 @@ function deepLinkHandler(deepLinkObject){
    //     }
    // }
 }
-Optimove.setDeepLinkHandler(deepLinkData);
+Optimove.setDeepLinkHandler(deepLinkHandler);
 ```
 
 ## Troubleshooting
