@@ -21,8 +21,6 @@ In your JS code, you can now use Optimove features
 
 ## Android
 
-### Troubleshooting
-
 Optimove Cordova SDK requires compileSdkVersion 31. Apps created with cordova 11 depend on `cordova-android@10.*` platform, which sets default compileSdkVersion to 30. If you are getting related errors, you can:
 
 1. Override compileSdkVersion in config.xml:
