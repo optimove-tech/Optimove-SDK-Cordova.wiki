@@ -1,4 +1,4 @@
-Initialization
+# Initialization
 
 Depending on which features were enabled for your app you will be able to retreive the following credentials from your Mobile Marketing UI:
 
@@ -17,6 +17,23 @@ Create a `optimove.json` file in your project's root directory with the followin
 ```
 
 In your JS code, you can now use Optimove features
+
+
+## Android
+
+### Troubleshooting
+
+Optimove Cordova SDK requires compileSdkVersion 31. Apps created with cordova 11 depend on `cordova-android@10.*` platform, which sets default compileSdkVersion to 30. If you are getting related errors, you can:
+
+1. Override compileSdkVersion in config.xml:
+```xml
+<platform name="android">
+	<preference name="android-targetSdkVersion" value="31" />
+</platform>
+```
+2. Upgrade the dependency `cordova platform update android@11.0.0`
+
+### Other
 
 (Optional) Optimove SDK includes Firebase Bill of Materials. You may override BoM version by adding build-extras.gradle to platforms/android/app with the following content.
 ```
