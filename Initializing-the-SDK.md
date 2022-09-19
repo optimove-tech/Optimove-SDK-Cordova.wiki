@@ -3,7 +3,12 @@
 * iOS plugin installation requires [CocoaPods](https://cocoapods.org/) (sudo gem install cocoapods)
 * The plugin depends on Promises. Ensure you have a [suitable promise polyfill](https://github.com/stefanpenner/es6-promise) available in your app runtime [if required](https://caniuse.com/#search=Promise)
 
+
 # Initialization
+To add the Optimove Cordova plugin to your project use:
+`cordova plugin add optimove-cordova-plugin` 
+in the root directory of your project.
+
 Depending on which features were enabled for your app you will be able to retreive the following credentials from your Mobile Marketing UI:
 
 - **YOUR_OPTIMOVE_CREDENTIALS** – Your unique SDK token in order to identify your Optimove tenant
