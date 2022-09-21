@@ -5,8 +5,8 @@
 
 
 # Initialization
-To add the Optimove Cordova plugin to your project use:\n
-`cordova plugin add optimove-cordova-plugin` \n
+To add the Optimove Cordova plugin to your project use:<br/>
+`cordova plugin add optimove-cordova-plugin` <br/>
 in the root directory of your project.
 
 Depending on which features were enabled for your app you will be able to retreive the following credentials from your Mobile Marketing UI:
