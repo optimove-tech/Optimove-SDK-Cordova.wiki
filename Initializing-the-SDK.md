@@ -39,6 +39,7 @@ Optimove Cordova SDK requires compileSdkVersion 31. Apps created with cordova 11
 </platform>
 ```
 2. Upgrade the dependency `cordova platform update android@11.0.0`
+> Please note that The default android toolchains have moved to JDK11 now, you must use JDK11, at least if you change any of the Android API target versions to 31 (or later).
 
 ### Other
 
