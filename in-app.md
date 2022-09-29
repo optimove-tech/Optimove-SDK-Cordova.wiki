@@ -103,11 +103,6 @@ Each inbox item may have an image associated with it. `getImageUrl` returns a st
 
 ```typescript
 Optimove.inAppGetInboxItems().then((items:InAppInboxItem[]) => {
-   items[0].getImageUrl()
+   items[0]["imageUrl"];
 }, error);
-```
-
-```typescript
-var items = await Optimove.getInboxItems();
-String url = items.first.getImageUrl();
 ```
