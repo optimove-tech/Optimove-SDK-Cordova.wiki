@@ -28,7 +28,7 @@ Create a `optimove.json` file in your project's root directory with the followin
 In your JS code, you can now use Optimove features
 
 If you are using typescript please add 
-` files : ["./node_modules/optimove-cordova-plugin/src/core/declarations/ambient/interfaces.d.ts"]` to your tsconfig.json. <br/>
+``` files : ["./node_modules/optimove-cordova-plugin/src/core/declarations/ambient/interfaces.d.ts"]``` to your tsconfig.json. <br/>
 
 ## Android
 
