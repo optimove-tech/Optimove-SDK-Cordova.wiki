@@ -1,4 +1,4 @@
-# Configuration
+![apple-developers](C:\Users\tom_b\Downloads\apple-keys.png)# Configuration
 
 Optimove SDK provides all functionality to handle push registration & notifications using FCM and APNS.
 
@@ -53,11 +53,13 @@ To integrate into your iOS project, you have to complete the following steps:
 
 In order to generate a P8 key for Apple services first access your account at `https://developer.apple.com/` and select 'Certificates, Identifiers & Profiles', then select 'Keys' on the left.
 
-![Apple Developer - Keys](images/apple-keys.png)
+<img width="1278" alt="apple-keys" src="https://user-images.githubusercontent.com/106683327/193060264-70b0b1ff-6b3f-4bd6-a728-28340c8967ff.png">
+
 
 Select 'Create a Key' and on the form 'Register a New Key' enter a meaningful name such as 'APNS Access Key' and check the 'Enable' checkbox for 'Apple Push Notifications service (APNs)', click 'Continue'.
 
-![Apple Developer - Register Key](images/register-key.png)
+<img width="1229" alt="register-key" src="https://user-images.githubusercontent.com/106683327/193060578-f848bb97-bb87-4ab9-b8f2-a7e75e042ced.png">
+
 
 On the confirmation screen double check the APNs enablement is set then click 'Register'
 
@@ -83,7 +85,8 @@ In order to enable Optimove to track the push notifications, you'll need to add 
 
 1. Select `File > New > Target` on XCode
 2. Select the Notification Service Extension target from the `iOS > Application` section
-![Adding Notification Extension Service template](images/add-nse.png)
+![add-nse](https://user-images.githubusercontent.com/106683327/193061361-c122eb01-315a-4059-af56-af40866f82dd.png)
+
 3. Click `Next`
 4. Specify a name for your extension
 5. Click `Finish`
