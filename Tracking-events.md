@@ -18,4 +18,9 @@ Once you and the Optimove Product Integration Team have reviewed your use cases,
 - - **Boolean**: Is either "true" or "false" values, not a string
 - Optimove supports up to 50 parameters per custom event
 
-To track custom events, call the `reportEvent` method of the Optimove singleton:
+To track custom events, call the `reportEvent` method :
+```javascript
+eventParams = { param1: "value1", ...}
+Optimove.reportEvent("eventName", eventParams);
+```
+(eventParams can also be null).
