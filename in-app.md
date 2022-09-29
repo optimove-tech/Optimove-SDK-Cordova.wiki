@@ -17,17 +17,17 @@ Setting `inAppConsentStrategy` to `auto-enroll` will automatically enroll all yo
 
 Setting `inAppConsentStrategy` to `explicit-by-user` will give you the option to manually control the consent of a user. You can control the consent by calling the following method:
 
-```javascript
-Optimove.updateConsentForUser(boolean)
+```typescript
+Optimove.inAppUpdateConsent(true);
 ```
 
 ## Deep-linking for In-App
 
-The following sample code shows how to use Optimove to control the in app buttons:
+The following sample code shows how to use Optimove to control the in-app buttons:
 
-```javascript
-Optimove.setInAppDeeplinkHandler((data) {
-    // Called when a user taps on a push notification or its action buttons
+```typescript
+Optimove.setInAppDeeplinkHandler((inAppButtonPress: InAppButtonPress) => {
+    // Called when a user taps on an in-app button
 });
 ```
 
@@ -39,20 +39,22 @@ In-app messages can optionally be persisted in a user-level inbox for later retr
 
 To retrieve a list of messages from the user's inbox and present the first in the list, see the following example:
 
-```javascript
-var items = await Optimove.getInboxItems();
-Optimove.presentInboxMessage(items[0]);
+```typescript
+Optimove.inAppGetInboxItems().then((items:InAppInboxItem[]) => {
+   Optimove.inAppPresentInboxMessage(items[0]);
+}, error);
 ```
 
 ### Mark as read
 
 To mark a single or all inbox messages as read:
 
-```javascript
-var items = await Optimove.getInboxItems();
-
+```typescript
 //single
-Optimove.markAsRead(items[0]);
+Optimove.inAppGetInboxItems().then((items:InAppInboxItem[]) => {
+   Optimove.markAsRead(items[0]);
+}, error);
+
 //all
 Optimove.markAllInboxItemsAsRead();
 ```
@@ -61,9 +63,10 @@ Optimove.markAllInboxItemsAsRead();
 
 You can also delete an in-app message from inbox:
 
-```javascript
-var items = await Optimove.getInboxItems();
-Optimove.deleteMessageFromInbox(items[0]);
+```typescript
+Optimove.inAppGetInboxItems().then((items:InAppInboxItem[]) => {
+   Optimove.inAppDeleteMessageFromInbox(items[0]);
+}, error);
 ```
 
 ### Inbox updated handler
@@ -78,9 +81,9 @@ In order to be notified when inbox changes you may set up a handler. The handler
 
 You can use it as follows:
 
-```javascript
-Optimove.setOnInboxUpdatedHandler(()=> {
-      
+```typescript
+Optimove.setOnInboxUpdatedHandler(() => {
+   //
 });
 ```
 
@@ -88,15 +91,23 @@ Optimove.setOnInboxUpdatedHandler(()=> {
 
 You can retrieve an inbox summary as follows:
 
-```javascript
-var summary = await Optimove.getInboxSummary();
+```typescript
+Optimove.inAppGetInboxSummary().then((inboxSummary: InAppInboxSummary) => {
+  //
+}, error);
 ```
 
 ### Get inbox item's image URL
 
-Each inbox item may have an image associated with it. `imageUrl` is a string url to the image or `null` if there is no image.
+Each inbox item may have an image associated with it. `getImageUrl` returns a string url to the image or `null` if there is no image.
 
-```javascript
+```typescript
+Optimove.inAppGetInboxItems().then((items:InAppInboxItem[]) => {
+   items[0].getImageUrl()
+}, error);
+```
+
+```typescript
 var items = await Optimove.getInboxItems();
-String url = items[0].imageUrl;
+String url = items.first.getImageUrl();
 ```
