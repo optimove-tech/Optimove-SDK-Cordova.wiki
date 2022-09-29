@@ -101,12 +101,12 @@ platform :ios, '10.0'
 
 target 'My Application' do # Your app target
   use_frameworks!
-  pod 'OptimoveSDK', '~> 5.0' # We've added this dependency in a previous step
+  pod 'OptimoveSDK', '~> 5.1' # We've added this dependency in a previous step
 end
 
 target 'My Notification Extension' do # Your new extension target
   use_frameworks!
-  pod 'OptimoveNotificationServiceExtension', '~> 5.0'
+  pod 'OptimoveNotificationServiceExtension', '~> 5.1'
 end
 ```
 
