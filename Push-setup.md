@@ -2,7 +2,7 @@
 
 Optimove SDK provides all functionality to handle push registration & notifications using FCM and APNS.
 
-## Android
+## ************** Android **************
 
 To integrate into your Android project, you have to complete the following steps:
 
@@ -45,7 +45,7 @@ To begin, ensure you have [added the Firebase components](https://firebase.googl
 Also, make sure you have the `google-services.json` file from your Firebase app 'General' settings, in the root of your Cordova project.
 
 
-## iOS
+## ************** iOS **************
 
 To integrate into your iOS project, you have to complete the following steps:
 
