@@ -51,7 +51,7 @@ Next, modify `config.xml` to add the following:
 
 ## ************** Typescript / Javascript **************
 
-Finally, configure a deep link handler on the ts/js side:
+Finally, configure a deep link handler:
 ```typescript 
 Optimove.setDeepLinkHandler((deepLink: DeepLink) => {
    //
