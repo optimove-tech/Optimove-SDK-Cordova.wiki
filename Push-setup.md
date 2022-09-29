@@ -135,25 +135,21 @@ For push delivery tracking, dismissed tracking and badges to work correctly you 
 
 > Note that due to iOS limitations badge is not set when app is in the foreground
 
-# Registering for & Handling Push Notifications - javascript side
+## ************** Typescript / Javascript **************
+
 To register for push notifications call 
-`Optimove.pushRegister();`.
+```typescript
+Optimove.pushRegister();
+```
 
-The following sample code shows how to use Optimove to handle push notifications and deep links.
+The following sample code shows how to use Optimove to handle push notifications.
 
-```JS
-Optimove.setPushOpenedHandler((push) {
+```typescript
+Optimove.setPushOpenedHandler((push: PushNotification) => {
     // Called when a user taps on a push notification or its action buttons
 });
 
-Optimove.setPushReceivedHandler((push) {
+Optimove.setPushReceivedHandler((push: PushNotification) => {
     // Called when a push is received with your app in the foreground
 });
-
-Optimove.setDeeplinkHandler((outcome) {
-    // Called when the app is opened with a deeplink
-});
-
-// When you are ready to request the push token from the user, call:
-Optimove.pushRequestToken();
 ```
