@@ -1,4 +1,4 @@
-![apple-developers](C:\Users\tom_b\Downloads\apple-keys.png)# Configuration
+# Configuration
 
 Optimove SDK provides all functionality to handle push registration & notifications using FCM and APNS.
 
