@@ -99,7 +99,7 @@ Optimove.inAppGetInboxSummary().then((inboxSummary: InAppInboxSummary) => {
 
 ### Get inbox item's image URL
 
-Each inbox item may have an image associated with it. `getImageUrl` returns a string url to the image or `null` if there is no image.
+Each inbox item may have an image associated with it.
 
 ```typescript
 Optimove.inAppGetInboxItems().then((items:InAppInboxItem[]) => {
