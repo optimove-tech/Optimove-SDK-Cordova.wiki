@@ -9,6 +9,8 @@ To enable deferred deep linking add the flag below to your `optimove.json`:
 }
 ```
 
+## ************** Android **************
+
 Next, modify `config.xml` to add the following:
 
 ```xml
@@ -39,20 +41,11 @@ Next, modify `config.xml` to add the following:
 
 > Note that setting `android:autoVerify="true"` will verify ownership of the domain, so, instead of offering a list of apps to select from your app will open automatically. No further actions are needed to enable this.
 
-
-Finally, configure a deep link handler on the javascript side:
+Finally, configure a deep link handler on the ts/js side:
 ```javascript 
-function deepLinkHandler(deepLinkObject){
-   console.log(deepLinkObject);
-   // {
-   //     "resolution": 4,
-   //     "data": {
-   //         "data": {"my-data": true},
-   //         ...
-   //     }
-   // }
-}
-Optimove.setDeepLinkHandler(deepLinkHandler);
+Optimove.setDeepLinkHandler((deepLink: DeepLink) => {
+   //
+});
 ```
 
 ## Troubleshooting
