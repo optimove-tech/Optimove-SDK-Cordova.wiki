@@ -29,25 +29,7 @@ In your JS code, you can now use Optimove features
 
 If you are using typescript please add 
 ` files : ["./node_modules/optimove-cordova-plugin/src/core/declarations/ambient/interfaces.d.ts"]` to your tsconfig.json. <br/>
-Example:
- ```{
-    "compilerOptions": {
-          "target": "es2015",
-          "allowSyntheticDefaultImports": true,
-          "module": "esnext",
-          "moduleResolution": "node",
-      },
-      "files": [
-          "./node_modules/optimove-cordova-plugin/src/core/declarations/ambient/interfaces.d.ts",
-      ],
-       "include":[
-          "./www/ts/*.ts"
-      ],
-      "exclude": [
 
-      ]
-  }
-```
 ## Android
 
 Optimove Cordova SDK requires compileSdkVersion 31. Apps created with cordova 11 by default depend on `cordova-android@10.*` platform, which sets default compileSdkVersion to 30. If you are getting related errors, you can:
