@@ -49,7 +49,7 @@ Next, modify `config.xml` to add the following:
 
 ## ************** iOS **************
 
-If your generated native project contains AppDelegate (most likely), add the following to `AppDelegate.m`:
+If your generated native project contains AppDelegate (most likely), add the following to the `AppDelegate.m`:
 
 ```objective-c
 - (BOOL)application:(UIApplication *)application continueUserActivity:(NSUserActivity *)userActivity restorationHandler:(void (^)(NSArray<id<UIUserActivityRestoring>> *restorableObjects))restorationHandler {
@@ -57,7 +57,7 @@ If your generated native project contains AppDelegate (most likely), add the fol
 }
 ```
 
-If instead there is a SceneDelegate, add the following to `SceneDelegate.m`:
+If instead there is a SceneDelegate, add the following to the `SceneDelegate.m`:
 ```objective-c
 - (void) scene:(UIScene *)scene continueUserActivity:(NSUserActivity *)userActivity API_AVAILABLE(ios(13.0)){
     [Optimove_Cordova scene:scene continueUserActivity: userActivity];
