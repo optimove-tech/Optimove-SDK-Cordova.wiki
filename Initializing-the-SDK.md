@@ -59,3 +59,30 @@ After you have added the plugin, please do
 2. `cordova prepare ios`
 3. After first adding ios platform you may need to open the project in Xcode and fix errors if any.
 
+## ************** Typescript / Javascript **************
+
+### javascript
+
+In your main app (for example, `www/js/index.js`), you can use global `Optimove` object, for example, like this:
+
+```javascript
+document.addEventListener('deviceready', function () {
+    if (typeof Optimove === 'undefined') {
+      console.info('Optimove plugin not found');
+      return;
+    }
+
+    Optimove.setPushReceivedHandler(() => {});
+}, false);
+```
+
+### typescript
+
+In your main app (for example, `www/ts/index.ts`) you need to additionally declare type of the `Optimove` global object like so:
+
+```typescript
+declare var Optimove: Optimove;
+```
+
+
+
