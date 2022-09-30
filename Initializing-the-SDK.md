@@ -59,9 +59,7 @@ After you have added the plugin, please do
 2. `cordova prepare ios`
 3. After first adding ios platform you may need to open the project in Xcode and fix errors if any.
 
-## ************** Typescript / Javascript **************
-
-The way you 
+## ************** Typescript / Javascript **************
 
 ### javascript
 
