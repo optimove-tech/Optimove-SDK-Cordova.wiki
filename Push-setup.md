@@ -41,8 +41,8 @@ On the "Mobile Push" tab, click the cog icon in the row for Android and in the p
 
 ### Integrate SDK components with your Android project
 
-To begin, ensure you have [added the Firebase components](https://firebase.google.com/docs/android/setup) to your app as shown below.
-Also, make sure you have the `google-services.json` file from your Firebase app 'General' settings, in the root of your Cordova project.
+1. Add `google-services.json` file from your Firebase app 'General' settings, in the root of your Cordova project.
+2. run `cordova prepare android`
 
 
 ## ************** iOS **************
