@@ -71,7 +71,7 @@ You now have all the details to configure your Mobile Messaging UI. Select your 
 
 ### Configure your app capabilities and entitlements
 
-In your app project settings use the "+ capability" button to add the Background Modes and Push Notifications capabilities, in Background Modes you should have the "Remote Notifications" mode checked.
+In your app project settings use the "+ capability" button to add the `Background Modes` and `Push Notifications` capabilities, in `Background Modes` you should have the "Remote Notifications" mode checked.
 
 > Note you must use a real device to test push notifications on iOS because simulators cannot register for push notifications.
 
