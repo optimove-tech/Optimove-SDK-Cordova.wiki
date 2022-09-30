@@ -57,4 +57,5 @@ ext {
 After you have added the plugin, please do
 1. `cd app/platforms/ios` and  `pod install`
 2. `cordova prepare ios`
+3. After first adding ios platform you may need to open the project in Xcode and fix errors if any.
 
