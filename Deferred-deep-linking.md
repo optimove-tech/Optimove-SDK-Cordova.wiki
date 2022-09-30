@@ -49,7 +49,11 @@ Next, modify `config.xml` to add the following:
 
 ## ************** iOS **************
 
-If your generated native project contains AppDelegate (most likely), add the following to the `AppDelegate.m`:
+First, you need to associate a domain with your app. Note that the subdomain you specify here should match the one you specified on the deep link configuration page in the Mobile Marketing UI.
+
+Add the `Associated Domains` capability to your main app target. Set 'domains' to `applinks:{yourSubdomain}.lnk.click`
+
+Next, if your generated native project contains AppDelegate (most likely), add the following to the `AppDelegate.m`:
 
 ```objective-c
 - (BOOL)application:(UIApplication *)application continueUserActivity:(NSUserActivity *)userActivity restorationHandler:(void (^)(NSArray<id<UIUserActivityRestoring>> *restorableObjects))restorationHandler {
