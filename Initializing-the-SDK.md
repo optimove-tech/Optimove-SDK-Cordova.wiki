@@ -30,7 +30,7 @@ In your JS code, you can now use Optimove features
 If you are using typescript please add 
 ``` files : ["./node_modules/optimove-cordova-plugin/src/core/declarations/ambient/interfaces.d.ts"]``` to your tsconfig.json. <br/>
 
-## Android
+## ************** Android **************
 
 Optimove Cordova SDK requires compileSdkVersion 31. Apps created with cordova 11 by default depend on `cordova-android@10.*` platform, which sets default compileSdkVersion to 30. If you are getting related errors, you can:
 
@@ -41,7 +41,7 @@ Optimove Cordova SDK requires compileSdkVersion 31. Apps created with cordova 11
 </platform>
 ```
 2. Upgrade the dependency `cordova platform update android@11.0.0`
-> Please note that The default android toolchains have moved to JDK11 now, you must use JDK11, at least if you change any of the Android API target versions to 31 (or later).
+> Please note that the default android toolchains have moved to JDK11 now, you must use JDK11, at least if you change any of the Android API target versions to >=31.
 
 ### Other
 
@@ -53,3 +53,10 @@ ext {
     OptimoveFirebaseBoMVersion = "28.2.0"
 }
 ```
+
+## ************** iOS **************
+
+After you have added the plugin, please do
+1. `cd app/platforms/ios` and  `pod install`
+2. `cordova prepare ios`
+
