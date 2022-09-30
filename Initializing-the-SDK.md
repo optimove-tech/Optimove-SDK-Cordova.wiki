@@ -5,9 +5,7 @@
 
 
 # Initialization
-To add the Optimove Cordova plugin to your project use:<br/>
-`cordova plugin add optimove-cordova-plugin` <br/>
-in the root directory of your project.
+To add the Optimove Cordova plugin to your project use: `cordova plugin add optimove-cordova-plugin` in the root directory of your project.
 
 Depending on which features were enabled for your app you will be able to retreive the following credentials from your Mobile Marketing UI:
 
@@ -28,7 +26,7 @@ Create a `optimove.json` file in your project's root directory with the followin
 After you modify `optimove.json` don't forget to run `cordova prepare <platform>`.
 
 Finally, if you are using typescript please add 
-``` files : ["./node_modules/optimove-cordova-plugin/src/core/declarations/ambient/interfaces.d.ts"]``` to your tsconfig.json. <br/>
+``` files : ["./node_modules/optimove-cordova-plugin/src/core/declarations/ambient/interfaces.d.ts"]``` to your tsconfig.json.
 
 ## ************** Android **************
 
