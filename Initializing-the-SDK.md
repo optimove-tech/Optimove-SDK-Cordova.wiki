@@ -61,6 +61,8 @@ After you have added the plugin, please do
 
 ## ************** Typescript / Javascript **************
 
+In either case you dont need to import anything from the plugin module.
+
 ### javascript
 
 In your main app (for example, `www/js/index.js`), you can use global `Optimove` object, for example, like this:
