@@ -91,8 +91,7 @@ In order to enable Optimove to track the push notifications, you'll need to add 
 4. Specify a name for your extension
 5. Click `Finish`
 6. In your `Podfile` add a new target matching the extension's name
-7. Locate the `Notification Service Extension`'s `target` declaration
-8. Add the `OptimoveNotificationServiceExtension` SDK to the target's dependencies list
+7. Add the `OptimoveNotificationServiceExtension` SDK to the target's dependencies list
 
 If using CocoaPods, add the following to your Podfile and run `pod install`.
 
