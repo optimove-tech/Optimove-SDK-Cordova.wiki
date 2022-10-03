@@ -61,7 +61,7 @@ Next, if your generated native project contains AppDelegate (most likely), add t
 ...
 
 - (BOOL)application:(UIApplication *)application continueUserActivity:(NSUserActivity *)userActivity restorationHandler:(void (^)(NSArray<id<UIUserActivityRestoring>> *restorableObjects))restorationHandler {
-    return [Optimove_Cordova application:application continueUserActivity:userActivity restorationHandler:restorationHandler];
+    return [Optimove_Cordova application:application userActivity:userActivity restorationHandler:restorationHandler];
 }
 ```
 
@@ -72,11 +72,11 @@ If instead there is a SceneDelegate, add the following to the `SceneDelegate.m`:
 ...
 
 - (void) scene:(UIScene *)scene continueUserActivity:(NSUserActivity *)userActivity API_AVAILABLE(ios(13.0)){
-    [Optimove_Cordova scene:scene continueUserActivity: userActivity];
+    [Optimove_Cordova scene:scene userActivity:userActivity];
 }
 
 - (void)scene:(UIScene * _Nonnull)scene willConnectToSession:(UISceneSession * _Nonnull)session options:(UISceneConnectionOptions * _Nonnull)connectionOptions API_AVAILABLE(ios(13.0)){
-    [Optimove_Cordova scene:scene willConnectToSession:session options:connectionOptions];
+    [Optimove_Cordova scene:scene session:session options:connectionOptions];
 }
 ```
 
