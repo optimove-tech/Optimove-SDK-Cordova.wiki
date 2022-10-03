@@ -56,6 +56,10 @@ Add the `Associated Domains` capability to your main app target. Set 'domains' t
 Next, if your generated native project contains AppDelegate (most likely), add the following to the `AppDelegate.m`:
 
 ```objective-c
+#import "Bridging-Header.h"
+
+...
+
 - (BOOL)application:(UIApplication *)application continueUserActivity:(NSUserActivity *)userActivity restorationHandler:(void (^)(NSArray<id<UIUserActivityRestoring>> *restorableObjects))restorationHandler {
     return [Optimove_Cordova application:application continueUserActivity:userActivity restorationHandler:restorationHandler];
 }
@@ -63,6 +67,10 @@ Next, if your generated native project contains AppDelegate (most likely), add t
 
 If instead there is a SceneDelegate, add the following to the `SceneDelegate.m`:
 ```objective-c
+#import "Bridging-Header.h"
+
+...
+
 - (void) scene:(UIScene *)scene continueUserActivity:(NSUserActivity *)userActivity API_AVAILABLE(ios(13.0)){
     [Optimove_Cordova scene:scene continueUserActivity: userActivity];
 }
