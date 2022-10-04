@@ -61,11 +61,7 @@ After you have added the plugin, please do
 
 ## ************** Typescript / Javascript **************
 
-In either case you dont need to import anything from the plugin module.
-
-### javascript
-
-In your main app (for example, `www/js/index.js`), you can use global `Optimove` object, for example, like this:
+In either case you dont need to import anything from the plugin module. Types are available as ambient declarations. For example, in your `www/js/index.js` you can use global `Optimove` object like this:
 
 ```javascript
 document.addEventListener('deviceready', function () {
@@ -76,14 +72,6 @@ document.addEventListener('deviceready', function () {
 
     Optimove.setPushReceivedHandler(() => {});
 }, false);
-```
-
-### typescript
-
-In your main app (for example, `www/ts/index.ts`) you need to additionally declare type of the `Optimove` global object like so:
-
-```typescript
-declare var Optimove: Optimove;
 ```
 
 
