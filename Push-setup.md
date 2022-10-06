@@ -139,6 +139,13 @@ For push delivery tracking, dismissed tracking and badges to work correctly you 
 
 > Note that due to iOS limitations badge is not set when app is in the foreground
 
+Additionally, SDK gives you full control of when to clear the badge. For example, you can clear it when the app enters foreground by modifying your `AppDelegte.m` like so:
+
+```objective-c
+- (void)applicationWillEnterForeground:(UIApplication *)application{
+    UIApplication.sharedApplication.applicationIconBadgeNumber = 0;
+}
+```
 ## ************** Typescript / Javascript **************
 
 To register for push notifications call 
