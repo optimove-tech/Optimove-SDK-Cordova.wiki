@@ -150,7 +150,7 @@ Additionally, SDK gives you full control of when to clear the badge. For example
 
 To register for push notifications call 
 ```typescript
-Optimove.pushRegister();
+Optimove.pushRequestDeviceToken();
 ```
 
 The following sample code shows how to use Optimove to handle push notifications.
