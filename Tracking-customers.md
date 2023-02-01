@@ -39,6 +39,14 @@ Optimove.registerUser("YOUR_CUSTOMERS_USER_ID", "YOUR_CUSTOMERS_EMAIL");
 
 > **Important Note:** We recommend apps to send the SDK the `User Id` **every time** the app starts. It increases the chances of successful tracking of already existing end users. The SDK blocks multiple calls with the same `User Id` and/or `Email`, so it's perfectly safe to call `setUserId`/`registerUser` every time the app starts.
 
+## Signing out
+
+You can sign out user with
+
+```dart
+Optimove.signOutUser();
+```
+
 ## Encrypting SDK ID
 If you will be sending encrypted SDK ID, please follow the steps in [Reporting encrypted CustomerIDs](https://github.com/optimove-tech/Reporting-Encrypted-CustomerID)
 s
