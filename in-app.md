@@ -7,7 +7,7 @@ Your `optimove.json` file should look something like this:
 ```json
 {
   "optimoveCredentials": "YOUR_OPTIMOVE_CREDENTIALS",
-  "optimobileCredentials": "YOUR_OPTIMOVE_MOBILE_CREDENTIALS",
+  "optimoveMobileCredentials": "YOUR_OPTIMOVE_MOBILE_CREDENTIALS",
   "inAppConsentStrategy": "in-app-disabled|auto-enroll|explicit-by-user",
   "enableDeferredDeepLinking": false
 }
