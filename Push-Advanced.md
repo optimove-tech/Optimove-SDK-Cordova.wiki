@@ -11,3 +11,5 @@ In order to change the push icon to a custom one, you need to add the following 
 ```
 
 > Note that the icon must be a drawable resource, and not a mipmap resource.
+
+> Make sure to comply with the [status bar icon guidelines](https://developer.android.com/guide/practices/ui_guidelines/icon_design_status_bar.html) so the icon renders correctly on all devices. For help preparing assets, we suggest checking out the [Android Asset Studio](https://romannurik.github.io/AndroidAssetStudio/index.html)
