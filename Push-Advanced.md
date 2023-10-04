@@ -1,14 +1,20 @@
 ### Changing the Push Icon (only for Android)
 
-In order to change the push icon, you need to follow this guide.
+To change the push icon, you need to follow this guide.
 
-1. #### Add the icon to your project
+1. #### Create an icon
 
-    Add the icon to your Android project's `res/drawable` folder.
+    Create a new icon for your push notifications. The icon should be a white-on-transparent background image. The icon should be named `notification.png` (this name will used at point 3).
 
     > Make sure to comply with the [status bar icon guidelines](https://developer.android.com/guide/practices/ui_guidelines/icon_design_status_bar.html) so the icon renders correctly on all devices. For help preparing assets, we suggest checking out the [Android Asset Studio](https://romannurik.github.io/AndroidAssetStudio/index.html)
 
-2. #### Add the icon to your `config.xml` file
+    > Note that the icon must be a drawable, not a mipmap resource.
+
+2. #### Add the icon to your project
+
+    Add the icon to your Android project's `res/drawable` folder. 
+
+3. #### Add the icon to your `config.xml` file
 
     ```xml
     <config-file target="app/src/main/AndroidManifest.xml" parent="/manifest/application">
@@ -18,4 +24,3 @@ In order to change the push icon, you need to follow this guide.
     </config-file>
     ```
 
-> Note that the icon must be a drawable resource, and not a mipmap resource.
