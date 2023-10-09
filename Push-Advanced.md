@@ -2,13 +2,13 @@
 
 To change the push icon, you need to follow this guide.
 
-1. #### Create icons
+1. #### Create an icon
 
     We suggest checking out the [Android Asset Studio](https://romannurik.github.io/AndroidAssetStudio/index.html) to generate the icon.
 
     > Make sure to comply with the [status bar icon guidelines](https://developer.android.com/guide/practices/ui_guidelines/icon_design_status_bar.html) so the icon renders correctly on all devices.
 
-2. #### Add the icons to your project
+2. #### Add the icon to your project
 
     Copy drawable resources to `www/res` folder in the project.
 
