@@ -41,7 +41,7 @@ To change the push icon, you need to follow this guide.
 
     Make sure that the name of the drawable resource file matches the name in the configuration.
 
-5. #### Build the app
+5. #### Prepare the app
 
-    Remove the Android platform by running `rm -rf platforms/android`, then add it again by running `cordova platform add android`.
+    Run `cordova prepare android` to prepare the Android app.
 
