@@ -49,7 +49,7 @@ Make sure to run `cordova prepare android` to apply changes from `config.xml`.
 
 ## ************** iOS **************
 
-First, you need to associate a domain with your app. Note that the subdomain you specify here should match the one you specified on the deep link configuration page in the Mobile Marketing UI.
+First, you need to associate a domain with your app. Note that the subdomain you specify here should match the one you specified on the deep link configuration page in the Optimove UI.
 
 Add the `Associated Domains` capability to your main app target. Set 'domains' to `applinks:{yourSubdomain}.lnk.click`
 
