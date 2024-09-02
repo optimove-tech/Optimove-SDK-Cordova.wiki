@@ -26,7 +26,7 @@ Create a `optimove.json` file in your project's root directory with the followin
 After you modify `optimove.json` don't forget to run `cordova prepare <platform>`.
 
 Finally, if you are using typescript please add 
-``` files : ["./node_modules/@optimove-inc/cordova-sdk/index.d.ts"]``` to your tsconfig.json.
+``` "files" : ["./node_modules/@optimove-inc/cordova-sdk/index.d.ts"]``` to your tsconfig.json.
 
 ## ********************** Android **********************
 
