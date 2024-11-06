@@ -76,7 +76,9 @@ document.addEventListener('deviceready', function () {
 
 ## Delaying SDK Configuration
 
-To delay the SDK configuration, you can enable `delayedInitialization` by setting `"enable": true` in the `optimove.json` file. Specify the desired `region` and enable or disable features as needed.
+The `delayedInitialization` feature allows you to postpone adding Optimove and Optimobile credentials until a later point in your app's lifecycle, providing you with greater control over when the SDK is fully activated.
+
+To use this feature, include the `delayedInitialization` block in your `optimove.json` file, setting `"enable": true` and specifying both the `region` and the `featureSet`. In `featureSet`, you can control which services are initialized by setting `enableOptimove` and `enableOptimobile` to `true` or `false` as required.
 
 Example configuration:
 ```json
@@ -90,5 +92,6 @@ Example configuration:
     }
   }
 }
+
 ```
 
