@@ -85,10 +85,10 @@ Example configuration:
 {
   "delayedInitialization": {
     "enable": true,
-    "region": "DEV",
+    "region": "DEV|EU|US",
     "featureSet": {
-      "enableOptimove": true,
-      "enableOptimobile": false
+      "enableOptimove": true|false,
+      "enableOptimobile": true|false
     }
   }
 }
